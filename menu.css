@@ -1,0 +1,619 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: red;
+    overflow-x: hidden;
+}
+
+.container1 {
+    width: 100vw;
+    justify-content: space-around;
+}
+
+
+.star {
+    color: goldenrod;
+    font-size: 25px;
+
+}
+
+span {
+    color: red;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+marquee {
+    padding: 10px;
+    background-color: white;
+    height: 50px;
+    width: 100%;
+    position: sticky;
+    z-index: 1;
+}
+
+.top2 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 55px;
+    left: 50px
+}
+
+.logo img {
+    height: 90px;
+    width: 90px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    padding-left: 110px;
+}
+
+.logo2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0.5px;
+    right: -290px
+}
+
+.logo img {
+    height: 90px;
+    width: 90px;
+}
+
+.beach {
+    margin-top: 100px;
+}
+
+.beach img {
+    width: 100vw;
+    height: 60vh;
+}
+
+.beach h3 {
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+    font-size: 30px;
+}
+
+.white {
+    height:auto;
+    background-color: white;
+
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 80px 150px;
+    margin-left: 70px;
+    margin-top: -40px;
+
+
+}
+
+.boxes {
+    display: flex;
+    margin-left: 5px;
+    gap: 15px;
+    height: 55px;
+    width: 200px;
+    border: 2px solid brown;
+    border-radius: 30px;
+    margin-top: 20px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+
+}
+
+.box1,
+.box2,
+.box3,
+.box4,
+.box5,
+.box6,
+.box7,
+.box8,
+.box9,
+.box10,
+.box11,
+.box12,
+.box13,
+.box14,
+.box15,
+.box16,
+.box17 {
+    padding: 15px;
+    text-align: center;
+    font-family: fantasy;
+}
+h2{
+    font-family: "Monotype Corsiva", cursive;
+    font-size: 35px;
+}
+.pm{
+    display: flex;
+}
+.pic h2{
+    color: brown;
+    font-size: 30px;
+   margin-left: 200px;
+   margin-top: -20px;
+   
+}
+.pic h3{
+    font-size: 30px;
+    font-weight: lighter;
+    margin-left: 200px;
+    
+}
+
+.pic img{
+    height: 650px;
+    width: 500px;
+    margin-top: 10px;
+    margin-left: 200px;
+
+}
+.pm .b1{
+    height: 758px;
+    width: 600px;
+    border: 2px solid gray;
+    margin-left: 30px;
+    margin-top: -50px;
+
+
+}
+.b1 p{
+    color: red;
+    font-size: 20px;
+    padding:20px;
+    font-weight: bold;
+     text-align: center;
+    margin-top: 30px;
+    
+}
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+.b1 span{
+   font-size: 20px;
+    color: black;
+}
+
+/* second */
+.pm2{
+    display: flex;
+}
+
+.pic2 h2{
+    color: brown;
+    font-size: 30px;
+   margin-left: 30px;
+   margin-top: 60px;
+   
+}
+.pic2 h3{
+    font-size: 30px;
+    font-weight: lighter;
+    margin-left: 30px;
+    
+}
+
+.pic2 img{
+    height: 600px;
+    width: 500px;
+    margin-top: 10px;
+    margin-left: 30px;
+
+}
+.pm2 .b2{
+    height: 700px;
+    width: 600px;
+    border: 2px solid gray;
+    margin-left: 200px;
+    margin-top: 50px;
+
+
+}
+.b2 p{
+    color: red;
+    font-size: 20px;
+    padding:20px;
+    font-weight: bold;
+     text-align: center;
+    margin-top: 30px;
+    
+}
+
+/* THIRD */
+.pm3{
+    display: flex;
+}
+.pic3 h2{
+    color: brown;
+    font-size: 30px;
+   margin-left: 200px;
+   margin-top: 50px;
+   
+}
+.pic3 h3{
+    font-size: 30px;
+    font-weight: lighter;
+    margin-left: 200px;
+    
+}
+
+.pic3 img{
+    height: 700px;
+    width: 500px;
+    margin-top: 10px;
+    margin-left: 200px;
+
+}
+.pm3 .b3{
+    height: 790px;
+    width: 600px;
+    border: 2px solid gray;
+    margin-left: 30px;
+    margin-top: 50px;
+
+
+}
+.b3 p{
+    color:red;
+    font-size: 20px;
+   text-align: center;
+    margin-top: 30px;
+    font-weight: bold;
+    padding: 20px;
+    
+}
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+.b3 span{
+   font-size: 20px;
+    color: black;
+}
+
+/* FOUR */
+.pm4{
+    display: flex;
+}
+.pic4 h2{
+    color: brown;
+    font-size: 30px;
+   margin-left: 30px;
+  
+   margin-top: 50px;
+   
+}
+.pic4 h3{
+    font-size: 30px;
+    font-weight: lighter;
+    margin-left: 30px;
+    /* margin-top: 30px; */
+    
+}
+
+.pic4 img{
+    height: 730px;
+    width: 500px;
+    margin-top: 0px;
+    margin-left: 30px;
+
+}
+.pm4 .b4{
+    height: 750px;
+    width: 600px;
+    border: 2px solid gray;
+    margin-left: 200px;
+    margin-top: 50px;
+
+
+}
+.b4 p{
+    color: red;
+    font-size: 20px;
+    padding:20px;
+    font-weight: bold;
+     text-align: center;
+    margin-top: 30px;
+    
+}
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+.b4 span{
+   font-size: 20px;
+    color: black;
+}
+.pm2 .b2{
+    height: 700px;
+    width: 600px;
+    border: 2px solid gray;
+    margin-left: 200px;
+    margin-top: 50px;
+}
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+.b2 span{
+   font-size: 20px;
+    color: black;
+}
+
+.final{
+    background-color: black;
+    color: white;
+    height: 100px;
+    padding-top: 50px;
+    text-align: center;
+    margin-top: 0px;
+}
+
+.final a{
+    color: blue;
+    padding: 0px;
+}
+
+
+/* ================= MENU PAGE RESPONSIVE ================= */
+
+/* TABLET */
+
+@media screen and (max-width:1024px){
+
+.logo{
+    left:20px;
+}
+
+.logo2{
+    display:none;
+}
+
+a{
+    padding-left:35px;
+    font-size:15px;
+}
+
+.beach img{
+    width:100%;
+    height:auto;
+}
+
+.list{
+    justify-content:center;
+    margin-left:0;
+    padding:40px;
+}
+
+.pm,
+.pm2,
+.pm3,
+.pm4{
+    flex-direction:column;
+    align-items:center;
+}
+
+.pic h2,.pic h3,
+.pic2 h2,.pic2 h3,
+.pic3 h2,.pic3 h3,
+.pic4 h2,.pic4 h3{
+    margin-left:0;
+    text-align:center;
+}
+
+.pic img,
+.pic2 img,
+.pic3 img,
+.pic4 img{
+    width:80%;
+    height:auto;
+    margin-left:0;
+}
+
+.b1,
+.b2,
+.b3,
+.b4{
+    width:90% !important;
+    height:auto !important;
+    margin:20px auto !important;
+}
+}
+
+
+/* MOBILE */
+
+@media screen and (max-width:768px){
+
+.top2{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.logo{
+    position:static;
+    flex-wrap:wrap;
+}
+
+.logo2{
+    display:none;
+}
+
+.logo a{
+    display:block;
+    padding:10px;
+    text-align:center;
+}
+
+.beach{
+    margin-top:20px;
+}
+
+.beach img{
+    width:100%;
+    height:auto;
+}
+
+.list{
+    padding:20px;
+    margin-left:0;
+    justify-content:center;
+}
+
+.boxes{
+    width:95%;
+    justify-content:center;
+}
+
+.pm,
+.pm2,
+.pm3,
+.pm4{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.pic img,
+.pic2 img,
+.pic3 img,
+.pic4 img{
+    width:90%;
+    height:auto;
+    margin:auto;
+}
+
+.pic h2,
+.pic h3,
+.pic2 h2,
+.pic2 h3,
+.pic3 h2,
+.pic3 h3,
+.pic4 h2,
+.pic4 h3{
+    margin-left:0;
+    text-align:center;
+}
+
+.b1,
+.b2,
+.b3,
+.b4{
+    width:95% !important;
+    height:auto !important;
+    margin:20px auto !important;
+}
+
+.b1 p,
+.b2 p,
+.b3 p,
+.b4 p{
+    font-size:18px;
+}
+
+.b1 span,
+.b2 span,
+.b3 span,
+.b4 span{
+    font-size:17px;
+}
+
+.final{
+    height:auto;
+    padding:20px;
+}
+}
+
+
+/* SMALL MOBILE */
+
+@media screen and (max-width:480px){
+
+.logo img{
+    width:60px;
+    height:60px;
+}
+
+.logo a{
+    width:100%;
+    text-align:center;
+}
+
+.list{
+    padding:10px;
+}
+
+.boxes{
+    width:100%;
+}
+
+.pic img,
+.pic2 img,
+.pic3 img,
+.pic4 img{
+    width:95%;
+}
+
+.pic h2,
+.pic2 h2,
+.pic3 h2,
+.pic4 h2{
+    font-size:24px;
+}
+
+.pic h3,
+.pic2 h3,
+.pic3 h3,
+.pic4 h3{
+    font-size:20px;
+}
+
+.b1 p,
+.b2 p,
+.b3 p,
+.b4 p{
+    font-size:16px;
+}
+
+.b1 span,
+.b2 span,
+.b3 span,
+.b4 span{
+    font-size:15px;
+}
+
+.final{
+    font-size:12px;
+}
+}

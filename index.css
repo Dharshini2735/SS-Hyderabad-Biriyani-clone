@@ -1,0 +1,444 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: red;
+    overflow-x: hidden;
+}
+/* .equal{
+    margin-top: 20px;
+    margin-bottom: 20px;
+} */
+
+.container1 {
+    width: 100%;
+    justify-content: space-around;
+}
+
+
+
+.star {
+    color: goldenrod;
+    font-size: 25px;
+}
+
+span {
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+marquee {
+    padding: 10px;
+    background-color: white;
+    height: 50px;
+    width: 100%;
+    position: sticky;
+    z-index: 1;
+}
+
+.top2 {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap; 
+}
+
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 55px;
+    left: 50px;
+}
+.logo img {
+    height: 90px;
+    width: 90px;
+}
+a {
+    text-decoration: none;
+    color: white;
+    padding-left: 110px;
+}
+
+.logo2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0.5px;
+    right: -290px;
+}
+.logo img {
+    height: 90px;
+    width: 90px;
+}
+
+
+.beach {
+    margin-top: 100px;
+}
+.beach img {
+    width: 100vw;
+    height: 80vh;
+}
+
+
+.white1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: white;
+    height: 500px;
+    width: 100vw;
+}
+.white1 img{
+    padding:30px;
+    height:250px;
+    width:250px;
+}
+
+
+
+.content {
+    height: 450px;
+    width: 550px;
+    border: 2px solid red;
+    margin: auto;
+    box-shadow: rgb(85, 91, 255) 0px 0px 0px 3px, rgb(31, 193, 27) 0px 0px 0px 6px, rgb(255, 217, 19) 0px 0px 0px 9px, rgb(255, 156, 85) 0px 0px 0px 12px, rgb(255, 85, 85) 0px 0px 0px 15px;
+}
+.white1 h2 {
+    color: brown;
+    margin-top: 30px;
+    text-align: center;
+    font-family: "Monotype Corsiva", cursive;
+    font-size: 35px;
+}
+.white1 p {
+    line-height: 1.3;
+    margin-bottom: 30px;
+    padding: 10px;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+
+.third h1 {
+    margin-top: 30px;
+    font-family: "Monotype Corsiva", cursive;
+    font-size: 35px;
+    text-align: center;
+    color: white;
+    text-decoration: underline;
+}
+
+
+.boxes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding-top: 30px;
+    padding-bottom: 90px;
+}
+.box {
+    height: 250px;
+    width: 300px;
+    margin-top: 20px;
+    border: 10px solid white;
+}
+.box1 img {
+    width: 250px;
+    height: 230px;
+}
+.box2 img, .box3 img, .box4 img, .box5 img, .box6 img, .box7 img, .box8 img {
+    width: 100%;
+    height: 100%;
+}
+
+
+.white2 {
+    width: 100vw;
+    background-color: white;
+    padding: 50px 0;
+}
+.white2 h1 {
+    padding-bottom: 50px;
+    margin-top: 0px;
+    font-family: "Monotype Corsiva", cursive;
+    font-size: 35px;
+    text-align: center;
+    color: brown;
+    text-decoration: underline;
+}
+/* .service-box img{
+    width: 110px;
+    height: 110px;
+    padding: 10px;
+    z-index: 2;
+} */
+
+
+.cater img {
+    width: 100vw;
+    height: 60vh;
+}
+
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.service-box {
+    width: 180px;
+    height: 180px;
+    position: relative;
+    perspective: 1000px;
+}
+.front, .back {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    transition: 0.8s;
+    backface-visibility: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.front {
+    background: white;
+    border: 8px solid yellow;
+}
+.front img {
+    padding-top: 13px;
+    padding-left: 1px;
+    width: 200px;
+}
+.back {
+    background: red;
+    color: white;
+    transform: rotateY(180deg);
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px;
+}
+.service-box:hover .front {
+    transform: rotateY(180deg);
+}
+.service-box:hover .back {
+    transform: rotateY(360deg);
+}
+
+
+.footer {
+    margin-top: 0px;
+    height: 300px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    text-align: left;
+    display: flex;
+    flex-wrap: wrap; 
+    padding-left: 100px;
+}
+.footer > div {
+    flex: 1 1 200px;
+    padding: 10px;
+}
+.footer h2 {
+    margin-top: 30px;
+    padding-left: 0;
+}
+.footer h3, .footer h4 {
+    line-height: 2;
+    font-size: 18px;
+    font-weight: lighter;
+    padding-left: 0;
+}
+hr{
+    width: 100%;
+}
+.final{
+    background-color: black;
+    color: white;
+    height: 100px;
+    width: 100%;
+    padding-top: 50px;
+    text-align: center;
+    margin-top: 0px;
+    
+}
+
+.final a{
+    color: blue;
+    padding: 0px;
+}
+/* MOB2 */
+
+@media screen and (max-width:768px){
+
+body{
+    overflow-x:hidden;
+}
+
+.top2{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.logo{
+    position:static;
+    margin:15px 0;
+    flex-wrap:wrap;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+}
+
+.logo2{
+    display:none;
+}
+
+.logo a{
+    padding:8px 12px;
+    font-size:14px;
+}
+
+.beach{
+    margin-top:20px;
+}
+
+.beach img{
+    width:100%;
+    height:auto;
+}
+
+.white1{
+    flex-direction:column;
+    height:auto;
+    padding:20px;
+}
+
+.white1 img{
+    width:220px;
+    height:220px;
+}
+
+.content{
+    width:95%;
+    height:auto;
+    margin-top:20px;
+}
+
+.content h2{
+    font-size:28px;
+}
+
+.content p{
+    font-size:18px;
+    text-align:justify;
+}
+
+.box{
+    width:90%;
+    height:auto;
+}
+
+.box img{
+    width:100%;
+    height:auto;
+}
+
+.services{
+    gap:20px;
+}
+
+.footer{
+    padding-left:20px;
+    height:auto;
+}
+
+.footer>div{
+    flex:100%;
+}
+
+.final{
+    height:auto;
+    padding:20px;
+}
+}
+/* sm*/
+@media screen and (max-width:480px){
+
+span{
+    font-size:16px;
+}
+
+.star{
+    font-size:18px;
+}
+
+marquee{
+    font-size:13px;
+}
+
+.logo a{
+    display:block;
+    width:100%;
+    text-align:center;
+}
+
+.white1 img{
+    width:180px;
+    height:180px;
+}
+
+.content h2{
+    font-size:24px;
+}
+
+.content p{
+    font-size:16px;
+}
+
+.third h1,
+.white2 h1{
+    font-size:28px;
+}
+
+.service-box{
+    width:150px;
+    height:150px;
+}
+
+.front img{
+    width:150px;
+}
+
+.back{
+    font-size:18px;
+}
+
+.footer h2{
+    font-size:22px;
+}
+
+.footer h3,
+.footer h4{
+    font-size:15px;
+}
+
+.final{
+    font-size:12px;
+}
+}

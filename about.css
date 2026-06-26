@@ -1,0 +1,408 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: red;
+    overflow-x: hidden;
+}
+
+.container1 {
+    width: 100vw;
+    justify-content: space-around;
+}
+
+
+.star {
+    color: goldenrod;
+    font-size: 25px;
+
+}
+
+span {
+    color: red;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+marquee {
+    padding: 10px;
+    background-color: white;
+    height: 50px;
+    width: 100%;
+    position: sticky;
+    z-index: 1;
+}
+
+.top2 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 55px;
+    left: 50px
+}
+
+.logo img {
+    height: 90px;
+    width: 90px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    padding-left: 110px;
+}
+
+.logo2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0.5px;
+    right: -290px
+}
+
+.logo img {
+    height: 90px;
+    width: 90px;
+}
+
+.beach {
+    margin-top: 100px;
+}
+
+.beach img {
+    width: 100vw;
+    height: 60vh;
+}
+
+.beach h3 {
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+    font-size: 30px;
+}
+
+.white{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+}
+.rb{
+    height: 450px;
+    width: 1150px;
+    background-color: red;
+    border-radius: 10px;
+margin:20px;
+display:flex
+}
+.rb h2{
+    text-align: center;
+    padding-top: 20px;
+    font-size: 35px;
+     font-family: "Monotype Corsiva", cursive;
+}
+.rb img{
+    height: 330px;
+    width: 250px;
+    border-radius: 20px;
+    border: solid black;
+    margin-top: 20px;
+    margin-left: 20px;
+     margin-right: 50px;
+}
+.rb p{
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+}
+
+.rb h5{
+    font-weight: lighter;
+    padding-top: 120px;
+    font-size: 20px;
+ padding: 120px 30px 30px 20px;
+    color: white;
+    text-align: justify;
+    line-height: 1.1;
+}
+.bf{
+    background-color: white;
+    margin-top:-100px;
+    height:300px
+}
+.top{
+    margin-left: 200px;
+     margin-top: 100px;
+    height: 50px;
+    width: 1100px;
+    background-color: red;
+    border: 2px solid yellow;
+}
+.top p{
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+.bf h5{
+    margin-left: 200px;
+    font-size: 23px;
+    font-weight: lighter;
+    text-align: justify;
+    margin-right: 230px;
+}
+
+
+.bottom{
+   margin-left: 200px;
+     margin-top: 10px;
+    height: 50px;
+    width: 1100px;
+    background-color: red;
+    border: 2px solid yellow;
+}
+.bottom p{
+    font-size: 25px;
+    font-weight: lighter;
+    text-align: center;
+    color: white;
+}
+.final{
+    background-color: black;
+    color: white;
+    height: 100px;
+    padding-top: 50px;
+    text-align: center;
+    margin-top: 0px;
+}
+
+.final a{
+    color: blue;
+    padding: 0px;
+}
+
+   /* TABLET RESPONSIVE
+ */
+
+@media screen and (max-width:1024px){
+
+.logo{
+    left:20px;
+}
+
+.logo img{
+    height:70px;
+    width:70px;
+}
+
+.logo2{
+    display:none;
+}
+
+a{
+    padding-left:35px;
+    font-size:15px;
+}
+
+.beach img{
+    width:100%;
+    height:auto;
+}
+
+.rb{
+    width:95%;
+    height:auto;
+    padding:20px;
+}
+
+.rb img{
+    width:220px;
+    height:300px;
+}
+
+.rb h5{
+    padding-top:40px;
+    font-size:18px;
+}
+
+.top,
+.bottom{
+    width:90%;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.bf h5{
+    margin-left:40px;
+    margin-right:40px;
+}
+
+}
+
+
+   /* MOBILE RESPONSIVE */
+
+@media screen and (max-width:768px){
+
+body{
+    overflow-x:hidden;
+}
+
+marquee{
+    font-size:15px;
+}
+
+span{
+    font-size:18px;
+}
+
+.star{
+    font-size:18px;
+}
+
+.top2{
+    display:block;
+}
+
+.logo{
+    position:static;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    padding:10px;
+}
+
+.logo img{
+    height:70px;
+    width:70px;
+}
+
+.logo2{
+    display:none;
+}
+
+.logo a{
+    padding:10px;
+    font-size:14px;
+}
+
+.beach{
+    margin-top:20px;
+}
+
+.beach img{
+    width:100%;
+    height:auto;
+}
+
+.white{
+    display:block;
+}
+
+.rb{
+    width:95%;
+    height:auto;
+    display:block;
+    margin:auto;
+    padding:15px;
+}
+
+.rb h2{
+    font-size:30px;
+}
+
+.rb img{
+    display:block;
+    margin:auto;
+    width:230px;
+    height:300px;
+}
+
+.rb p{
+    text-align:center;
+    margin-top:10px;
+}
+
+.rb h5{
+    padding-top:20px;
+    font-size:18px;
+    text-align:justify;
+}
+
+.bf{
+    margin-top:20px;
+    height:auto;
+    padding-bottom:20px;
+}
+
+.top,
+.bottom{
+    width:95%;
+    margin:auto;
+}
+
+.top p,
+.bottom p{
+    font-size:20px;
+    text-align:center;
+    padding-top:10px;
+}
+
+.bf h5{
+    margin:20px;
+    font-size:18px;
+    text-align:justify;
+}
+
+.final{
+    height:auto;
+    padding:20px;
+    font-size:14px;
+}
+
+
+
+   /* SMALL MOBILE */
+
+@media screen and (max-width:480px){
+
+.logo a{
+    display:block;
+    width:100%;
+    text-align:center;
+    padding:8px;
+}
+
+.rb img{
+    width:180px;
+    height:240px;
+}
+
+.rb h5{
+    font-size:16px;
+}
+
+.top p,
+.bottom p{
+    font-size:17px;
+}
+
+.bf h5{
+    font-size:16px;
+}
+
+.final{
+    font-size:12px;
+}
+
+}
+}

@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: red;
+    overflow-y: scroll;
+}
+
+.container1 {
+    width: 100vw;
+    justify-content: space-around;
+}
+
+/* Top running */
+.star {
+    color: goldenrod;
+    font-size: 25px;
+}
+
+span {
+    color: red;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+
+
+/* Top running */
+marquee {
+    padding: 10px;
+    background-color: white;
+    height: 50px;
+    width: 100%;
+    position: fixed;
+}
+
+
+.top2 {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.menu {
+
+    position: absolute;
+    top: 100px;
+    left: 30px;
+    color: white;
+    font-size: 30px;
+
+}
+
+/* middle logo */
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 90px;
+    left: 42vw;
+}
+
+.logo img {
+    height: 200px;
+    width: 200px;
+}
+
+/* right cart  */
+
+.cart {
+
+    position: absolute;
+    top: 100px;
+    left: 95vw;
+    /* right: 20px; */
+    color: white;
+    font-size: 30px;
+
+}
+
+
+.beach {
+    padding-top: 290px;
+}
+
+.beach img {
+    width: 100vw;
+    height: 60vh;
+}
+
+.beach h3 {
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+    font-size: 30px;
+}
+
+.boxes {
+    display: grid;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    height: 100px;
+    width: 200px;
+    border: 5px solid white;
+    margin-top: 40px;
+}
